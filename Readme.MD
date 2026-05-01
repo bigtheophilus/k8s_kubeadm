@@ -35,7 +35,7 @@
 
 
 
-## Note on the master Node the following port where opened: 
+## Note on the master Node the following port where opened: (Also note that just opening port 6443 will work)
 
 #### port 6443 for Kubernetes API server (default k8s port) 
 
@@ -271,3 +271,4 @@ kubectl get pods -A
 
 
 
+# k8s_kubeadm
